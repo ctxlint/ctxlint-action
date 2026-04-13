@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: vamshidhar199/ctxlint-action@v1
+      - uses: ctxlint/ctxlint-action@v1
 ```
 
 ## Full example with inputs
 
 ```yaml
-- uses: vamshidhar199/ctxlint-action@v1
+- uses: ctxlint/ctxlint-action@v1
   with:
     path: .
     strict: true
@@ -55,4 +55,4 @@ jobs:
 ## Related
 
 - [@ctxlint/ctxlint](https://www.npmjs.com/package/@ctxlint/ctxlint) — the underlying npm package
-- [github.com/vamshidhar199/Ctxlint](https://github.com/vamshidhar199/Ctxlint) — source repository
+- [github.com/ctxlint/Ctxlint](https://github.com/ctxlint/Ctxlint) — source repository

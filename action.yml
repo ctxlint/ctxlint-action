@@ -2,7 +2,7 @@ name: 'ctxlint'
 description: >
   Lint AI agent context files (CLAUDE.md, AGENTS.md) for stale file
   references, dead commands, directory trees, and token waste.
-author: 'vamshidhar199'
+author: 'ctxlint'
 
 branding:
   icon: 'check-circle'
