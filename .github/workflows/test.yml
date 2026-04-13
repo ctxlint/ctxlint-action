@@ -1,0 +1,25 @@
+name: Test ctxlint-action
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run ctxlint-action on this repo
+        uses: ./
+        with:
+          path: .
+          strict: false
+
+      - name: Run ctxlint-action in strict mode
+        uses: ./
+        with:
+          path: .
+          strict: true
+        continue-on-error: true

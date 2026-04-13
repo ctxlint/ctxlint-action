@@ -1,0 +1,17 @@
+{
+  "name": "ctxlint-action",
+  "version": "1.0.0",
+  "description": "GitHub Action — lint AI agent context files in CI",
+  "main": "index.js",
+  "scripts": {
+    "build": "ncc build index.js -o dist",
+    "test": "node index.js"
+  },
+  "dependencies": {
+    "@actions/core": "^1.10.0",
+    "@actions/exec": "^1.1.0"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.0"
+  }
+}

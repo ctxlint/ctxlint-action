@@ -1,0 +1,33 @@
+name: 'ctxlint'
+description: >
+  Lint AI agent context files (CLAUDE.md, AGENTS.md) for stale file
+  references, dead commands, directory trees, and token waste.
+author: 'vamshidhar199'
+
+branding:
+  icon: 'check-circle'
+  color: 'blue'
+
+inputs:
+  path:
+    description: 'Project directory to scan. Defaults to repo root.'
+    required: false
+    default: '.'
+  strict:
+    description: 'Fail on warnings in addition to errors.'
+    required: false
+    default: 'false'
+  fail-on-warnings:
+    description: 'Alias for strict.'
+    required: false
+    default: 'false'
+
+outputs:
+  issues-found:
+    description: 'Total number of issues detected'
+  exit-code:
+    description: 'Raw exit code returned by ctxlint'
+
+runs:
+  using: 'node20'
+  main: 'dist/index.js'
